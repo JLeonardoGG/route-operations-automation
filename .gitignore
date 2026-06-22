@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.app/
+
+demo/plantilla_demo.xlsx
+demo/gps_crudos/
+custodias_app/outputs/
+RUTAS*.xlsx
